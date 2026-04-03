@@ -401,7 +401,9 @@ def cancel(number: str):
         results.pop(key, None)
     return jsonify({"status": "cancelled"}), 200
 
-
+@app.route("/", methods=["GET"])
+def root():
+    return jsonify({"status": "ok"})
 # ─────────────────────────────────────────────
 # Entry point
 # ─────────────────────────────────────────────
